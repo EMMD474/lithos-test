@@ -1,1 +1,1 @@
-from device 1
+device 2 version

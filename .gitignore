@@ -1,0 +1,8 @@
+# Obsidian workspace state (device-specific, do not sync)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
